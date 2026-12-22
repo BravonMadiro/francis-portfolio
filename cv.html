@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Francis Bravon Madiro — CV</title>
+  <meta name="author" content="Francis Bravon Madiro">
+  <meta name="description" content="CV: operations and technology. Club Manager at Thika Gymkhana Club; formerly ICT Administrator for three Cocoa Collections properties in Nairobi and Nyali.">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <style>
+    /* A4 CV. Print this page to PDF, or use assets/francis-bravon-madiro-cv.pdf */
+    @page { size: A4; margin: 11mm 13mm 10mm; }
+
+    :root {
+      --ink: #191813;
+      --soft: #4f4c45;
+      --accent: #8F330A;
+      --line: #cfc9bb;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+    body {
+      margin: 0;
+      background: #e7e2d6;
+      color: var(--ink);
+      font-family: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+      font-size: 9.6pt;
+      line-height: 1.36;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 24px auto;
+      padding: 13mm 14mm 12mm;
+      background: #fff;
+      box-shadow: 0 2px 18px rgba(0, 0, 0, 0.12);
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { width: auto; min-height: 0; margin: 0; padding: 0; box-shadow: none; }
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* header */
+    .head {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: end;
+      gap: 8mm;
+      padding-bottom: 3.5mm;
+      border-bottom: 1.5px solid var(--ink);
+    }
+
+    h1 {
+      margin: 0;
+      font-family: "Space Grotesk", "Helvetica Neue", sans-serif;
+      font-weight: 700;
+      font-size: 25pt;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+
+    .role {
+      margin: 1.6mm 0 0;
+      font-family: "Instrument Serif", Georgia, serif;
+      font-style: italic;
+      font-size: 13pt;
+      line-height: 1.1;
+      color: var(--accent);
+    }
+
+    .contact {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      text-align: right;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 7.6pt;
+      line-height: 1.75;
+      color: var(--soft);
+    }
+
+    /* sections */
+    .sec { margin-top: 3.6mm; }
+
+    /* credentials start a fresh page */
+    .sec--page { break-before: page; margin-top: 0; }
+
+    .sec h2 {
+      margin: 0 0 2.4mm;
+      padding-bottom: 1.4mm;
+      border-bottom: 1px solid var(--line);
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 500;
+      font-size: 8.2pt;
+      letter-spacing: 0.09em;
+      color: var(--accent);
+      break-after: avoid;
+    }
+
+    .summary { margin: 0; font-size: 10pt; line-height: 1.5; }
+
+    /* experience */
+    .entry { margin-bottom: 2.5mm; break-inside: avoid; }
+    .entry:last-child { margin-bottom: 0; }
+
+    .entry-head {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      column-gap: 6mm;
+      align-items: baseline;
+    }
+
+    .entry-title {
+      margin: 0;
+      font-family: "Space Grotesk", "Helvetica Neue", sans-serif;
+      font-weight: 500;
+      font-size: 10.6pt;
+      line-height: 1.2;
+    }
+
+    .entry-date {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 7.6pt;
+      color: var(--soft);
+      white-space: nowrap;
+    }
+
+    .entry-org {
+      margin: 0.7mm 0 0;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 7.8pt;
+      color: var(--accent);
+    }
+
+    .entry-sites {
+      margin: 0.6mm 0 0;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 7.2pt;
+      line-height: 1.5;
+      color: var(--soft);
+    }
+
+    ul.b { margin: 1.4mm 0 0; padding-left: 4.2mm; }
+    ul.b li { margin-bottom: 0.55mm; }
+    ul.b li::marker { color: var(--accent); }
+
+    /* projects */
+    /* projects stay together as one block */
+    ul.proj { margin: 0; padding: 0; list-style: none; break-inside: avoid; }
+    ul.proj li {
+      position: relative;
+      margin-bottom: 1.3mm;
+      padding-left: 4.2mm;
+      break-inside: avoid;
+    }
+    ul.proj li:last-child { margin-bottom: 0; }
+    ul.proj li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+    .p-title {
+      font-family: "Space Grotesk", "Helvetica Neue", sans-serif;
+      font-weight: 500;
+      font-size: 9.8pt;
+    }
+    .p-meta {
+      margin-left: 3px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 7.3pt;
+      color: var(--soft);
+    }
+
+    /* skills */
+    .skills {
+      display: grid;
+      grid-template-columns: 33mm 1fr;
+      row-gap: 1.1mm;
+      column-gap: 3mm;
+      margin: 0;
+    }
+    .skills dt {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 7.6pt;
+      line-height: 1.55;
+      color: var(--accent);
+    }
+    .skills dd { margin: 0; font-size: 9.4pt; line-height: 1.45; }
+
+    /* certifications: two fixed columns (weasyprint has no column-count) */
+    ul.certs {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      column-gap: 8mm;
+      row-gap: 1.1mm;
+    }
+    ul.certs li {
+      font-size: 8.8pt;
+      line-height: 1.35;
+      break-inside: avoid;
+    }
+    .c-org {
+      margin-right: 3px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 7.2pt;
+      color: var(--accent);
+    }
+    .c-year {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 7.2pt;
+      color: var(--soft);
+    }
+
+    .edu { margin: 0; }
+    .edu strong {
+      font-family: "Space Grotesk", "Helvetica Neue", sans-serif;
+      font-weight: 500;
+      font-size: 10pt;
+    }
+    .edu span { color: var(--soft); }
+
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 6mm;
+      margin-top: 5mm;
+      padding-top: 2mm;
+      border-top: 1px solid var(--line);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 7.2pt;
+      color: var(--soft);
+    }
+
+    @media screen and (max-width: 800px) {
+      .page { width: auto; min-height: 0; margin: 12px; padding: 20px 18px; }
+      .head { grid-template-columns: 1fr; gap: 3mm; }
+      .contact { text-align: left; }
+      ul.certs { grid-template-columns: 1fr; }
+      .skills { grid-template-columns: 28mm 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="head">
+      <div>
+        <h1>Francis Bravon Madiro</h1>
+        <p class="role">Operations &amp; Technology</p>
+      </div>
+      <ul class="contact">
+        <li>Thika, Kenya</li>
+        <li><a href="tel:+254792668932">+254 792 668 932</a></li>
+        <li><a href="mailto:bravonmadiro@gmail.com">bravonmadiro@gmail.com</a></li>
+        <li><a href="https://bravonmadiro.github.io/francis-portfolio/">bravonmadiro.github.io/francis-portfolio</a></li>
+      </ul>
+    </header>
+
+    <section class="sec">
+      <h2>profile</h2>
+      <p class="summary">
+        Operations manager and technologist across club and hospitality operations and
+        multi-site IT. Currently Club Manager at Thika Gymkhana Club: day-to-day
+        operations, staff and payroll, facilities, vendors and the club&rsquo;s IT
+        systems. Previously ran IT for three hospitality properties and 60 users at
+        Cocoa Collections &mdash; redundant networks at 99.9% reported uptime, a
+        centralised log and SIEM-style stack, an IP-PBX rollout, and three system
+        migrations without losing a trading day. Builds AI agents and automation on
+        cloud platforms such as GCP.
+      </p>
+    </section>
+
+    <section class="sec">
+      <h2>experience</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Club Manager</h3>
+          <span class="entry-date">Nov 2026 &ndash; Present</span>
+        </div>
+        <p class="entry-org">Thika Gymkhana Club &middot; Thika</p>
+        <ul class="b">
+          <li>Direct day-to-day operations across in-house and outsourced departments, with monthly reporting to the Managing Committee.</li>
+          <li>Supervise staff and payroll, and manage facilities and vendors.</li>
+          <li>Maintain and run the club&rsquo;s IT systems and network alongside the operation.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">ICT Administrator</h3>
+          <span class="entry-date">Dec 2024 &ndash; Aug 2026</span>
+        </div>
+        <p class="entry-org">Cocoa Collections Ltd &middot; Nyali, Mombasa</p>
+        <p class="entry-sites">Sites: Sincerely Yours Serviced Apartments, Kilimani, Nairobi &middot; Cocoa Boutique Hotel &amp; Cocoa Luxury Resort, Nyali</p>
+        <ul class="b">
+          <li>Ran IT operations, networking and telecoms across the three hospitality properties and 60 users.</li>
+          <li>Built redundant Safaricom/Airtel links with policy-based failover and a WireGuard VPN mesh across all three sites; 99.9% reported network and VPN uptime.</li>
+          <li>Designed a Docker-based log management and SIEM-style stack on Graylog, OpenSearch and MongoDB for central security and network visibility.</li>
+          <li>Led the design and rollout of an enterprise IP-PBX on PBXact (Sangoma), with Fanvil handsets, external SIP trunk routing and an extension plan per property.</li>
+          <li>Coordinated multi-property migrations &mdash; Opera Cloud &rarr; Optima PMS, Symphony POS &rarr; Restroworks, Sun Financials &rarr; Xero &mdash; without losing a day of business.</li>
+          <li>Administered Active Directory and Microsoft 365; managed firewalls (Cisco Meraki, pfSense, OPNsense, Sophos, FortiGate), VLAN segmentation, backup and disaster recovery.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">IT Assistant</h3>
+          <span class="entry-date">Jun 2023 &ndash; Nov 2024</span>
+        </div>
+        <p class="entry-org">Muthu Nyali Beach Hotel Spa &middot; Mombasa</p>
+        <ul class="b">
+          <li>Maintained local networks and supported POS, CCTV and VoIP infrastructure.</li>
+          <li>Supported database synchronisation and API integrations between POS platforms and back-end accounting systems.</li>
+          <li>Handled backups, UPS monitoring and endpoint protection.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2>selected projects</h2>
+      <ul class="proj">
+        <li><span class="p-title">Three sites, one network</span> <span class="p-meta">Cocoa Collections &middot; 2025&ndash;26</span><br>Redundant links, failover and a WireGuard mesh across Nairobi and Nyali for 60 users.</li>
+        <li><span class="p-title">Visibility where there was none</span> <span class="p-meta">2025</span><br>Docker-based log and SIEM-style stack on Graylog, OpenSearch and MongoDB.</li>
+        <li><span class="p-title">A phone system that works</span> <span class="p-meta">2025</span><br>IP-PBX on PBXact with Fanvil handsets and SIP trunk routing across three sites.</li>
+        <li><span class="p-title">Migrations without drama</span> <span class="p-meta">2025&ndash;26</span><br>Staged PMS, POS and accounting cutovers with parallel running &mdash; no lost trading days.</li>
+      </ul>
+    </section>
+
+    <section class="sec sec--page">
+      <h2>skills</h2>
+      <dl class="skills">
+        <dt>operations</dt>
+        <dd>Team supervision &middot; Payroll &middot; Vendor &amp; facilities management &middot; Committee reporting &middot; Documentation &amp; training</dd>
+        <dt>infrastructure</dt>
+        <dd>Linux &middot; Windows Server &middot; Docker &middot; Microsoft 365 &middot; Active Directory</dd>
+        <dt>network &amp; security</dt>
+        <dd>Cisco Meraki &middot; pfSense &middot; OPNsense &middot; FortiGate &middot; WireGuard &middot; VLANs &middot; VPN &middot; Graylog &middot; OpenSearch</dd>
+        <dt>cloud &amp; automation</dt>
+        <dd>GCP &middot; n8n &middot; AI agents &middot; Python / Django</dd>
+        <dt>data &amp; code</dt>
+        <dd>SQL &middot; MongoDB &middot; Power BI &middot; Tableau / R &middot; React &middot; C++</dd>
+      </dl>
+    </section>
+
+    <section class="sec">
+      <h2>certifications</h2>
+      <ul class="certs">
+        <li><span class="c-org">Cisco</span>CCNAv7: Switching, Routing &amp; Wireless Essentials <span class="c-year">2023</span></li>
+        <li><span class="c-org">Cisco</span>Introduction to Networks <span class="c-year">2022</span></li>
+        <li><span class="c-org">Microsoft</span>Power BI Data Analyst <span class="c-year">2025</span></li>
+        <li><span class="c-org">Meta</span>Front-End Developer Professional Certificate <span class="c-year">2025</span></li>
+        <li><span class="c-org">Meta</span>Back-End Developer Professional Certificate <span class="c-year">2024</span></li>
+        <li><span class="c-org">Google</span>Data Analytics Professional Certificate <span class="c-year">2023</span></li>
+        <li><span class="c-org">Google</span>Technical Support Fundamentals <span class="c-year">2024</span></li>
+        <li><span class="c-org">C++ Institute</span>CPA: Programming Essentials in C++ <span class="c-year">2024</span></li>
+        <li><span class="c-org">TU Eindhoven</span>Ethics, Technology and Engineering <span class="c-year">2024</span></li>
+        <li><span class="c-org">UC Davis</span>Critical Thinking Skills for the Professional <span class="c-year">2024</span></li>
+        <li><span class="c-org">UC Davis</span>Emotional and Social Intelligence <span class="c-year">2024</span></li>
+      </ul>
+    </section>
+
+    <section class="sec">
+      <h2>education</h2>
+      <p class="edu"><strong>Diploma, Building &amp; Civil Engineering</strong> &mdash; Technical University of Mombasa. <span>Coursework complete 2022; award pending conferment.</span></p>
+    </section>
+
+    <footer class="foot">
+      <span>Portfolio &amp; case studies: bravonmadiro.github.io/francis-portfolio</span>
+      <span>References available on request</span>
+    </footer>
+  </div>
+</body>
+</html>
