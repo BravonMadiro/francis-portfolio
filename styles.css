@@ -394,13 +394,13 @@ em {
 
 .work-summary {
   display: grid;
-  grid-template-columns: 3.5rem minmax(0, 1.05fr) minmax(0, 1.5fr) auto 2rem;
+  grid-template-columns: 3.5rem minmax(0, 1.05fr) minmax(0, 1.5fr) 12.5rem 2rem;
   gap: 6px 24px;
   align-items: baseline;
   padding: 26px 12px;
   cursor: pointer;
   list-style: none;
-  transition: background-color 0.25s ease, color 0.25s ease, padding 0.25s ease;
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 .work-summary::-webkit-details-marker { display: none; }
@@ -470,7 +470,7 @@ em {
 .work-item:not([open]) .work-summary:focus-visible {
   background: var(--ink);
   color: var(--paper);
-  padding-inline: 20px;
+  box-shadow: inset 3px 0 0 var(--accent);
 }
 
 .work-item:not([open]) .work-summary:hover .work-desc,
@@ -900,7 +900,7 @@ em {
     white-space: normal;
   }
   .work-item:not([open]) .work-summary:hover,
-  .work-item:not([open]) .work-summary:focus-visible { padding-inline: 14px; }
+  .work-item:not([open]) .work-summary:focus-visible { box-shadow: inset 3px 0 0 var(--accent); }
 
   .work-body {
     grid-template-columns: 1fr;
