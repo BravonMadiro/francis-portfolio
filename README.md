@@ -11,17 +11,9 @@ Live: https://bravonmadiro.github.io/francis-portfolio/
 - `index.html` — the site
 - `styles.css` — all styling
 - `script.js` — footer year, reveal on scroll, nav scrollspy
-- `cv.html` — A4 CV source, prints to PDF
-- `assets/francis-bravon-madiro-cv.pdf` — the downloadable CV
+- `assets/francis-bravon-madiro-cv.pdf` — the CV served by the Download CV button
 
-## Regenerating the CV PDF
+## Updating the CV
 
-Edit `cv.html`, then render it with WeasyPrint:
-
-```bash
-python3 -m venv .venv
-.venv/bin/pip install weasyprint
-.venv/bin/python -c 'from weasyprint import HTML; HTML(filename="cv.html", base_url=".").write_pdf("assets/francis-bravon-madiro-cv.pdf")'
-```
-
-Or open `cv.html` in a browser and print to PDF (A4, margins default).
+Replace `assets/francis-bravon-madiro-cv.pdf` with the new export, keeping the
+same filename, then commit and push. The Download CV link needs no change.
